@@ -1,0 +1,1 @@
+const b=document.querySelector('.hamb'),m=document.querySelector('.menu'); if(b&&m){b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>{b.setAttribute('aria-expanded',String(m.classList.toggle('open')))});m.addEventListener('click',e=>{if(e.target.closest('a')){m.classList.remove('open');b.setAttribute('aria-expanded','false')}})}

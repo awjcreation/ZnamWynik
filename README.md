@@ -1,0 +1,2 @@
+# ZnamWynik.pl — rekonstrukcja v21, 2026-11-29
+Nie jest to oryginalny ZIP v21. Bazą jest odzyskany HTML z 10 września. Zachowano tekst, grafiki i układ bazowy, wydzielono CSS, JS i obrazy, zmniejszono portret o 15%, dodano menu i cennik. Kwoty nie zostały odzyskane; pozostawiono pola do ustalenia. Dokładne różnice graficzne v18–v21 nie są znane. Nie wykonano nowego usuwania tła portretu. Cennik jest rekonstrukcją, nie kopią oryginału. Otwórz index.html w przeglądarce.
